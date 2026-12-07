@@ -1,0 +1,6 @@
+{
+  "name": "Pastebin Lite",
+  "description": "Share text, code snippets, and logs instantly with optional time-to-live expiration and view-count limits backed by PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
